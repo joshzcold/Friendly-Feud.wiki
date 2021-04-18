@@ -48,5 +48,9 @@ const resources = {
 ```
 add your language to the language picker `components/language.js`
 
+```javascript
+        <option value="en">English ({t("english")})</option>
+        <option value="es">Español ({t("spanish")})</option> 
+```
 If you actually go through the trouble of translating `translation.json` 
 then in your pull request I can help you with the rest. 
